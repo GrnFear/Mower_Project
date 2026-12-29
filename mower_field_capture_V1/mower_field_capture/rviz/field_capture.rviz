@@ -1,0 +1,90 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+  - Class: rviz_common/Views
+    Name: Views
+Visualization Manager:
+  Global Options:
+    Fixed Frame: world
+    Background Color: 38; 43; 47
+    Frame Rate: 30
+  Displays:
+    - Class: rviz_default_plugins/Grid
+      Name: Reference Grid
+      Enabled: true
+      Plane: XY
+      Cell Size: 1
+      Alpha: 0.35
+      Color: 100; 110; 100
+    - Class: rviz_default_plugins/Marker
+      Name: Central Green Lawn (25 x 16.667 m)
+      Enabled: true
+      Marker Topic:
+        Value: /field_capture/lawn_map
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/TF
+      Name: Robot Frames
+      Enabled: true
+      Frame Timeout: 15
+      Show Arrows: true
+      Show Axes: false
+      Show Names: false
+      Marker Scale: 0.25
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Captured Corners
+      Enabled: true
+      Marker Topic:
+        Value: /field_capture/markers
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Planner Candidate Routes
+      Enabled: true
+      Marker Topic:
+        Value: /field_capture/route_markers
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Path
+      Name: Selected Route Preview (No Motion Control)
+      Enabled: true
+      Buffer Length: 1
+      Line Style: Billboards
+      Line Width: 0.16
+      Color: 115; 61; 31
+      Alpha: 1
+      Pose Style: None
+      Topic:
+        Value: /field_capture/selected_path_preview
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/Path
+      Name: Rear-Axle Tracking Reference (No Motion Control)
+      Enabled: false
+      Topic:
+        Value: /tracking/reference_path
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+    - Class: rviz_default_plugins/MarkerArray
+      Name: Simulation Center Trail
+      Enabled: false
+      Marker Topic:
+        Value: /vehicle_path/markers
+        Reliability Policy: Reliable
+        Durability Policy: Transient Local
+  Tools:
+    - Class: rviz_default_plugins/Interact
+      Hide Inactive Objects: true
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+  Views:
+    Current:
+      Class: rviz_default_plugins/Orbit
+      Distance: 32
+      Focal Point: 0; 0; 0
+      Pitch: 1.54
+      Yaw: 0
+      Target Frame: world
+      Value: Orbit (rviz)

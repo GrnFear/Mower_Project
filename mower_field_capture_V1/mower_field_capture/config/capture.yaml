@@ -1,0 +1,18 @@
+mower_field_capture:
+  ros__parameters:
+    field_frame: world
+    minimum_edge_m: 1.0
+    minimum_area_m2: 4.0
+    maximum_corner_angle_error_deg: 8.0
+    maximum_fit_residual_m: 0.25
+    capture_pose_topic: /localization/base_pose
+    allow_clicked_points: false
+    auto_minimum_distance_m: 0.25
+    auto_minimum_interval_s: 0.5
+    auto_maximum_points: 10000
+    track_visualization_max_points: 2000
+    boundary_file: ~/mower_field_capture_ws/results/field_boundary.json
+    draft_file: ~/mower_field_capture_ws/results/field_boundary_draft.json
+    field_library: ~/mower_field_capture_ws/results/fields
+    restore_draft: true
+    track_file: ~/mower_field_capture_ws/results/capture_track.json

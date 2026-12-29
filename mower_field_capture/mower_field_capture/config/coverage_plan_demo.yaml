@@ -1,0 +1,26 @@
+# Safe baseline configuration. The planner startup demo is isolated in its own ROS topics.
+task:
+  mowing_polygon: [-4.0, -3.0, 4.0, -3.0, 4.0, 3.0, -4.0, 3.0]
+  transit_polygon: [-16.6666666667, -12.5, 16.6666666667, -12.5, 16.6666666667, 12.5, -16.6666666667, 12.5]
+  obstacles: []
+  start_pose: [0.0, 0.0, 0.0]
+  entry_pose: [0.0, 0.0, 0.0]
+  effective_width_m: 0.68
+  lane_spacing_m: 0.60
+  sweep_angles_rad: [0.0]
+  phase_fractions: [0.0]
+vehicle:
+  wheelbase_m: 0.80
+  track_m: 0.64
+  max_steer_rad: 0.55
+  body_length_m: 1.15
+  body_width_m: 0.76
+clearance:
+  minimum_m: 0.20
+  mowing_boundary_margin_m: 0.0
+sampling:
+  route_step_m: 0.10
+  coverage_grid_resolution_m: 0.20
+closure:
+  position_tolerance_m: 0.03
+  heading_tolerance_rad: 0.03
